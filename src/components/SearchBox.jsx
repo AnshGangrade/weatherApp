@@ -11,7 +11,7 @@ const SearchBox = ({ getWeatherDetails }) => {
 
     const handleSubmit = async (evt) => {
         evt.preventDefault();
-        const API_URL = `http://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${city}`;
+        const API_URL = `https://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${city}`;
         getWeatherDetails(API_URL);
         setCity("");
     };
